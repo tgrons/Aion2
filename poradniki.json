@@ -23,6 +23,24 @@
       "opis": "Osiem klas edycji Global (Steam, EU): skille aktywne, pasywki i stygmy, z priorytetem tam, gdzie podaje go źródło.",
       "data": "2026-11-11",
       "plik": "klasy/index.html"
+    },
+    {
+      "tytul": "Chanter: makro po zmianach Season 2",
+      "opis": "Jak ułożyć makro Chantera po zmianach Season 2: stos skilli od dołu, konfiguracja w grze i skille ręczne.",
+      "data": "2026-12-18",
+      "plik": "makro-chanter-s2.html"
+    },
+    {
+      "tytul": "Spiritmaster: makro po zmianach Season 2",
+      "opis": "Jak ułożyć makro Spiritmastera po zmianach Season 2: linia obrażeń i linia duchów, konfiguracja w grze i skille ręczne.",
+      "data": "2026-12-18",
+      "plik": "makro-spiritmaster-s2.html"
+    },
+    {
+      "tytul": "Season 2: zmiany Chantera i Spiritmastera",
+      "opis": "Zmiany skilli Chantera i Spiritmastera w Season 2 według oficjalnych patch notes z 16.12.2026, z ikonami.",
+      "data": "2026-12-16",
+      "plik": "zmiany-s2-chanter-spiritmaster.html"
     }
   ]
 }
