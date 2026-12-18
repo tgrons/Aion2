@@ -41,6 +41,18 @@
       "opis": "Zmiany skilli Chantera i Spiritmastera w Season 2 według oficjalnych patch notes z 16.12.2026, z ikonami.",
       "data": "2026-12-16",
       "plik": "zmiany-s2-chanter-spiritmaster.html"
+    },
+    {
+      "tytul": "Cleric: makro po zmianach Season 2",
+      "opis": "Jak ułożyć makro Clerica po zmianach Season 2: układ hybrydowy Window i Burn, konfiguracja w grze i skille ręczne.",
+      "data": "2026-12-18",
+      "plik": "makro-cleric-s2.html"
+    },
+    {
+      "tytul": "Templar: makro po zmianach Season 2",
+      "opis": "Jak ułożyć makro Templara (tank) po zmianach Season 2: linia Annihilate i linia Judgment, konfiguracja w grze i skille ręczne.",
+      "data": "2026-12-18",
+      "plik": "makro-templar-s2.html"
     }
   ]
 }
